@@ -8,7 +8,7 @@ FE 규칙
 BE 규칙
 - BE
 
-회의록
+[회의록](https://github.com/Tmax1grp/Final_project/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 지식 정리
 - EX) CORS
