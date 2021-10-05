@@ -1,4 +1,4 @@
-팀 공통 규칙
+[팀 공통 규칙](https://github.com/Tmax1grp/Final_project/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - 프로젝트 규칙
 - 브랜치 전략
 
